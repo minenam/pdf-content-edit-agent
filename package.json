@@ -1,0 +1,13 @@
+{
+  "name": "pdf-content-edit-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "prepare-review": "node scripts/review.js prepare",
+    "approve": "node scripts/review.js approve"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "puppeteer-core": "24.12.1" }
+}
