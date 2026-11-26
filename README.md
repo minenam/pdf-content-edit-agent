@@ -2,7 +2,7 @@
 
 “「달빛 우체국」 1쪽의 ‘까닥’을 ‘까닭’으로 고쳐 주세요.” Codex가 요청을 해석하고, 로컬 프로그램이 학생용·교사용 PDF 후보를 만든다. 담당자는 브라우저에서 실제 지면을 비교하고 승인할 회차를 선택한다.
 
-**[시연 영상 보기](demo/walkthrough.mp4)** · [프로젝트 제출서 Ⅰ–Ⅸ](SUBMISSION.md) · [가상 고객 문의](sample/request.txt)
+[발표자료 PPTX · 10쪽](demo/presentation.pptx) · **[시연 영상 보기](demo/walkthrough.mp4)** · [프로젝트 제출서 Ⅰ–Ⅸ](SUBMISSION.md) · [가상 고객 문의](sample/request.txt)
 
 ## 직접 확인하기
 
